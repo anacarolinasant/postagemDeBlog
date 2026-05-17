@@ -1,0 +1,122 @@
+
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container {
+    width: 80%;
+    max-width: 800px;
+    margin-top: 50px;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}   
+
+.title {
+    font-size: 2.5em;
+    color: #333;
+    margin-bottom: 20px;
+    width: 100%;
+
+
+}
+
+.row-flex {
+    display: block;
+}
+
+.forms-caderno {
+    background: white;
+    border-radius: 2rem;
+    padding: 2.5rem;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+     width: 100%;
+    max-width: 550px;
+    transition: transform 0.3s ease;
+    }
+
+
+        
+.forms-caderno:hover {
+
+    transform: translateY(-5px);
+}
+
+form {
+    display: flex;
+    flex-direction: column;  
+    gap: 1.5rem;            
+    }
+
+form div {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+        }
+
+
+        label {
+            font-weight: 600;
+            color: #333;
+            font-size: 0.95rem;
+            letter-spacing: -0.2px;
+        }
+
+
+        input, textarea {
+            width: 100%;
+            padding: 0.9rem 1.2rem;
+            font-size: 1rem;
+            font-family: inherit;
+            border: 2px solid #e2e8f0;
+            border-radius: 1rem;
+            transition: all 0.3s ease;
+            outline: none;
+            background: #f8fafc;
+        }
+
+        input:focus, textarea:focus {
+            border-color: #667eea;
+            background: white;
+            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+        }
+
+
+
+
+.artes-publicadas {
+    background: white;
+    border-radius: 2rem;
+    padding: 2rem;
+    margin-top: 2rem;
+    width: 100%;
+    max-width: 550px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+.artes-publicadas h2 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #333;
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 3px solid #667eea;
+    display: inline-block;
+    width: 100%;
+}
+
+.arte:last-child {
+    margin-bottom: 0;
+}
+
+
+.arte:hover {
+    transform: translateX(5px);
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
